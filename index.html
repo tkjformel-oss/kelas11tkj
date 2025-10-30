@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Selamat Datang di 11 TKJ</title>
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+body {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #5bb0f6 0%, #ffffff 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+  color: #001f4d;
+}
+
+/* Dekorasi ikon TKJ */
+.tkj-decor {
+  position: absolute;
+  opacity: 0.25;
+  animation: float 10s infinite ease-in-out alternate;
+  z-index: 0;
+}
+@keyframes float {
+  0% { transform: translateY(0) rotate(0deg); }
+  100% { transform: translateY(-25px) rotate(10deg); }
+}
+.router { top: 10%; left: 10%; width: 70px; animation-delay: 0s; }
+.cpu { top: 60%; left: 80%; width: 70px; animation-delay: 2s; }
+.chip { top: 30%; left: 70%; width: 60px; animation-delay: 4s; }
+.gear { top: 75%; left: 20%; width: 80px; animation-delay: 1s; }
+.lan { top: 45%; left: 5%; width: 60px; animation-delay: 3s; }
+
+/* Konten utama */
+.welcome-box {
+  position: relative;
+  z-index: 2;
+  background: rgba(255,255,255,0.15);
+  border: 2px solid #ffffff; /* border putih tunggal */
+  border-radius: 20px;
+  backdrop-filter: blur(8px);
+  text-align: center;
+  padding: 40px 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.logo {
+  width: 120px;
+  height: 120px;
+  margin-bottom: 20px;
+  border-radius: 50%;
+  border: 2px solid #ffffff; /* border putih tunggal */
+  background: white;
+  object-fit: cover;
+}
+
+h1 {
+  color: #001f4d;
+  font-size: 2.4em;
+  margin-bottom: 10px;
+}
+
+p {
+  color: #001f4d;
+  font-size: 1.1em;
+  margin-bottom: 25px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 30px;
+  background: #ffc107;
+  color: #001f4d;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+.btn:hover {
+  background: #ffda47;
+  transform: scale(1.05);
+}
+
+/* Responsif */
+@media (max-width: 600px) {
+  .welcome-box {
+    padding: 25px 30px;
+  }
+  h1 { font-size: 1.8em; }
+  p { font-size: 1em; }
+  .tkj-decor { width: 45px; }
+  .logo { width: 80px; height: 80px; }
+}
+</style>
+</head>
+<body>
+  <!-- Dekorasi ikon TKJ -->
+  <img src="code.png" alt="router" class="tkj-decor router">
+  <img src="global-network.png" alt="cpu" class="tkj-decor cpu">
+  <img src="web-development.png" alt="chip" class="tkj-decor chip">
+  <img src="microchip.png" alt="gear" class="tkj-decor gear">
+  <img src="web.png" alt="lan" class="tkj-decor lan">
+
+  <!-- Konten utama -->
+  <div class="welcome-box">
+    <img src="logo tkj.jpg" alt="Logo TKJ" class="logo">
+    <h1>Welcome to TKJ!</h1>
+    <p>“Ngoding, Ngetik, Nge-LAN — Hidup TKJ!”</p>
+    <a href="guru.html" class="btn">Masuk</a>
+  </div>
+</body>
+</html>
